@@ -74,6 +74,7 @@
 - [Launchy](http://www.launchy.net/) - The Open Source Keystroke Launcher.
 - [Listery](http://www.listary.com/) - Keep files at your fingertips. An unique search utility.
 - [Ninite](https://ninite.com/) - The easiest, fastest way to update or install software.
+- [NotchNook Windows](https://notchnook.win/) - Media controls, file shortcuts, timers, notes, and coding agent status in a compact bar at the top of the screen. 48-hour trial, then a one-time purchase.
 
 ### Terminal
 
