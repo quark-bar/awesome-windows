@@ -27,6 +27,7 @@
 
 - [AIMP](http://www.aimp.ru/) - Audio player.
 - [Audacity](http://audacityteam.org/) - Audio Editor and Recorder.
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Extracts 192 kbps MP3 audio from videos with batch processing and an optional trim-before-extract editor.
 - [Winamp](http://www.winamp.com/) - Music player capable of playing MP3s, MP2s, WAVs, VOCs and MIDI files.
 
 ### Compression
